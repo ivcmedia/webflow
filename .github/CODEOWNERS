@@ -1,0 +1,7 @@
+# Who reviews what on webflow.
+#
+# These scripts load on client Webflow sites (served from ivcmedia.github.io/webflow),
+# so every change needs an approval from Evan, Ethan or an org owner before merging.
+# The ruleset on `main` requires a code owner review.
+
+*    @evsawyer @ethanhandelman @chadivc @donkefant
